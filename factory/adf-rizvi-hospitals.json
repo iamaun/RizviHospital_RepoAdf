@@ -1,0 +1,12 @@
+{
+	"name": "adf-rizvi-hospitals",
+	"properties": {
+		"globalParameters": {
+			"email_recipient": {
+				"type": "string",
+				"value": "rizviboypro786@gmail.com"
+			}
+		}
+	},
+	"location": "centralindia"
+}
