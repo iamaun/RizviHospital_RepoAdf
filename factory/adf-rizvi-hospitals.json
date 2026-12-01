@@ -9,6 +9,10 @@
 			"env": {
 				"type": "string",
 				"value": "DEV"
+			},
+			"logic_apps_url": {
+				"type": "string",
+				"value": "https://prod-15.centralindia.logic.azure.com:443/workflows/2e3d4490e35c4862ad70c16455f41ee9/triggers/When_an_HTTP_request_is_received/paths/invoke?api-version=2016-10-01&sp=%2Ftriggers%2FWhen_an_HTTP_request_is_received%2Frun&sv=1.0&sig=JWO21uwdaAhESwag5fbyavEbwwJcs0qDCO-YE3MUwAE"
 			}
 		}
 	},
